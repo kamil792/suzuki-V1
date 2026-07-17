@@ -1,0 +1,30 @@
+{
+  "schema_version": "1",
+  "open_source": true,
+  "model_name": "poker44-vote-detector",
+  "model_version": "1",
+  "framework": "mlp",
+  "license": "MIT",
+  "repo_url": "https://github.com/kamil792/suzuki-V1",
+  "repo_commit": "",
+  "artifact_sha256": "9d7f435d166e987d3c6ee36615e42e27f541e61d0d65f9dd13492da97301d068",
+  "artifact_basename": "current.joblib",
+  "implementation_sha256": "6d47b106ad1099616d0e5464ddf8e670c7983e916dced9b57979fb87dae3f192",
+  "implementation_files": [
+    "neurons/miner.py",
+    "poker44_ml/inference.py",
+    "poker44_ml/features.py",
+    "poker44_ml/sequence_model.py",
+    "poker44_ml/stacked.py",
+    "poker44_ml/calibration.py",
+    "poker44_ml/batch_calibration.py",
+    "poker44/validator/payload_view.py"
+  ],
+  "inference_mode": "local-joblib",
+  "training_data_statement": "Trained on the Poker44 public training benchmark (api.poker44.net). No validator-private evaluation data used.",
+  "training_data_sources": [
+    "released_training_benchmark"
+  ],
+  "private_data_attestation": "No validator-private data used. Supervised artifacts use released benchmark labels only.",
+  "data_attestation": "No validator-private data used. Supervised artifacts use released benchmark labels only."
+}
