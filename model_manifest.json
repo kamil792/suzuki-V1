@@ -1,15 +1,15 @@
 {
   "schema_version": "1",
   "open_source": true,
-  "model_name": "poker44-vote-detector",
+  "model_name": "poker44-hier-detector",
   "model_version": "1",
   "framework": "mlp",
   "license": "MIT",
   "repo_url": "https://github.com/kamil792/suzuki-V1",
   "repo_commit": "",
-  "artifact_sha256": "9d7f435d166e987d3c6ee36615e42e27f541e61d0d65f9dd13492da97301d068",
+  "artifact_sha256": "f476bbc471fef600237725a4e3ae6a7d19bad1d3089698483a1d33300e05266d",
   "artifact_basename": "current.joblib",
-  "implementation_sha256": "6d47b106ad1099616d0e5464ddf8e670c7983e916dced9b57979fb87dae3f192",
+  "implementation_sha256": "896d0203248eb68b5ee493a637da5c5ce23a2825c689a1b83927a3bdfd8b4f7e",
   "implementation_files": [
     "neurons/miner.py",
     "poker44_ml/inference.py",
