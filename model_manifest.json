@@ -9,7 +9,7 @@
   "repo_commit": "",
   "artifact_sha256": "a5efad7a4a18f100be7ef94c51b25fb919df5d658e8313113fbb18e73107aa6a",
   "artifact_basename": "current.joblib",
-  "implementation_sha256": "df9641153aa0e445616593d3dc9fe20ec882e92d2d76921ea9c92101eee0ce34",
+  "implementation_sha256": "960bf7b0fd9a76459d4bcb8328b34f6feb64436a9eb04f67924f35a23afa210b",
   "implementation_files": [
     "neurons/miner.py",
     "poker44_ml/inference.py",
